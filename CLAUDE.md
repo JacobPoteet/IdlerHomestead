@@ -2,7 +2,7 @@
 
 Idle / roguelite homestead game in LÖVE 11.5 (LuaJIT). The design source of truth is [docs/GDD.md](docs/GDD.md). Read the relevant sections before implementing a feature, and update the doc (including the decision log) when a design decision changes.
 
-Follows the workflow standard in the user CLAUDE.md: squash merges, `/ship` to land a PR, `/release` to cut one, bugs fixed when found. Deviations are listed at the end.
+Follows the workflow standard in the user CLAUDE.md: squash merges, `/release` to cut a release,  bugs fixed when found. Deviations are listed at the end.
 
 ## Running
 - `love game` (or `lovec game` on Windows for console output). LÖVE is installed at `C:\Program Files\LOVE`.
